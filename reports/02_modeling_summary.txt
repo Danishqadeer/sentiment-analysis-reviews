@@ -1,0 +1,67 @@
+
+SENTIMENT ANALYSIS - MODELING RESULTS
+
+DATASET:
+  - Total reviews: 22,641
+  - Training set: 18,112 reviews
+  - Test set: 4,529 reviews
+  - Classes: Negative, Neutral, Positive
+
+FEATURE EXTRACTION:
+  - Method: TF-IDF Vectorization
+  - Max features: 5000
+  - N-gram range: (1, 2) - unigrams and bigrams
+  - Vocabulary size: 5,000
+
+MODELS EVALUATED:
+  1. Naive Bayes
+  2. Logistic Regression
+  3. Linear SVM
+  4. Random Forest
+
+BEST MODEL: Linear SVM
+
+TEST SET PERFORMANCE:
+  - Accuracy:  81.23%
+  - Precision: 78.61%
+  - Recall:    81.23%
+  - F1-Score:  79.63%
+
+CROSS-VALIDATION (5-Fold):
+  - Mean F1-Score: 80.14%
+  - Std Deviation: 0.0031
+  - Model stability: Excellent
+
+PER-CLASS PERFORMANCE:
+
+  Negative:
+    Precision: 57.40%
+    Recall: 47.47%
+    F1-Score: 51.96%
+    Support: 474 samples
+  Neutral:
+    Precision: 37.63%
+    Recall: 25.31%
+    F1-Score: 30.26%
+    Support: 565 samples
+  Positive:
+    Precision: 88.13%
+    Recall: 94.87%
+    F1-Score: 91.38%
+    Support: 3,490 samples
+
+BUSINESS VALUE:
+  - Automated sentiment classification of customer reviews
+  - Real-time monitoring of customer satisfaction
+  - Early detection of negative sentiment trends
+  - Data-driven product improvement insights
+
+FILES SAVED:
+  - models/tfidf_vectorizer.pkl
+  - models/best_model.pkl
+  - reports/model_comparison.csv
+  - visuals/05_model_comparison.png
+  - visuals/06_confusion_matrix.png
+  - visuals/07_cross_validation.png
+
+READY FOR DEPLOYMENT: YES ✓

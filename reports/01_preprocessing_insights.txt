@@ -1,0 +1,28 @@
+
+TEXT PREPROCESSING & EDA - KEY FINDINGS
+
+Dataset Overview:
+- Total Reviews: 22,641
+- Positive: 17,448 (77.1%)
+- Neutral: 2,823 (12.5%)
+- Negative: 2,370 (10.5%)
+
+Review Length:
+- Average words per review: 28.1
+- Positive reviews avg length: 27.8
+- Neutral reviews avg length: 29.5
+- Negative reviews avg length: 28.2
+
+Text Preprocessing Steps Applied:
+1. Lowercase conversion
+2. URL removal
+3. Punctuation removal
+4. Number removal
+5. Tokenization
+6. Stopword removal
+7. Lemmatization
+
+Next Steps:
+- Feature extraction (TF-IDF, Count Vectorizer)
+- Model building (Naive Bayes, Logistic Regression, etc.)
+- Evaluation and optimization
